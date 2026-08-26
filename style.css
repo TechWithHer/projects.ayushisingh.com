@@ -86,8 +86,7 @@ a {
 
     letter-spacing: -0.02em;
 
-    transition:
-        opacity 0.2s ease;
+    transition: opacity 0.2s ease;
 }
 
 
@@ -110,8 +109,7 @@ a {
 
 
 .navigation a {
-    transition:
-        color 0.2s ease;
+    transition: color 0.2s ease;
 }
 
 
@@ -190,7 +188,7 @@ a {
 
 
 /* =========================================
-   DEVOPS 3D BACKGROUND
+   SUBTLE DEVOPS 3D BACKGROUND
 ========================================= */
 
 .hero-background {
@@ -258,7 +256,7 @@ a {
 
 
 /* -----------------------------------------
-   Nodes
+   DevOps Nodes
 ----------------------------------------- */
 
 .devops-node {
@@ -273,7 +271,8 @@ a {
     background: #64748b;
 
     box-shadow:
-        0 0 12px rgba(
+        0 0 12px
+        rgba(
             148,
             163,
             184,
@@ -400,7 +399,8 @@ a {
 
     height: 28px;
 
-    border: 1px solid
+    border:
+        1px solid
         rgba(
             100,
             116,
@@ -486,7 +486,7 @@ a {
 
 
 /* =========================================
-   PROJECT SECTIONS
+   PROJECT SECTION
 ========================================= */
 
 .projects-section {
@@ -495,9 +495,9 @@ a {
 
 
 .section-heading {
-    max-width: 720px;
+    max-width: 800px;
 
-    margin-bottom: 38px;
+    margin-bottom: 28px;
 }
 
 
@@ -525,12 +525,86 @@ a {
 }
 
 
-.section-heading p {
-    margin-top: 12px;
+.section-subtitle {
+    margin-top: 7px;
 
     color: #64748b;
 
-    line-height: 1.7;
+    font-size: 0.8rem;
+
+    font-weight: 700;
+
+    text-transform: uppercase;
+
+    letter-spacing: 0.12em;
+}
+
+
+.section-heading p {
+    margin-top: 14px;
+
+    color: #64748b;
+
+    line-height: 1.75;
+}
+
+
+/* =========================================
+   PROJECT OVERVIEW BUTTON
+========================================= */
+
+.project-overview {
+    margin-bottom: 30px;
+}
+
+
+.overview-button {
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 8px;
+
+    padding: 9px 15px;
+
+    border:
+        1px solid
+        #334155;
+
+    border-radius: 7px;
+
+    background:
+        rgba(
+            15,
+            23,
+            42,
+            0.65
+        );
+
+    color: #cbd5e1;
+
+    font-size: 0.82rem;
+
+    font-weight: 600;
+
+    transition:
+        background 0.2s ease,
+        border-color 0.2s ease,
+        color 0.2s ease;
+}
+
+
+.overview-button:hover {
+    background: #1e293b;
+
+    border-color: #475569;
+
+    color: #ffffff;
+}
+
+
+.overview-button span {
+    font-size: 0.9rem;
 }
 
 
@@ -665,7 +739,7 @@ a {
 
 
 /* =========================================
-   DESCRIPTION
+   PROJECT DESCRIPTION
 ========================================= */
 
 .project-content p {
@@ -833,7 +907,7 @@ a {
     }
 
 
-    /* Sections */
+    /* Section */
 
     .projects-section {
         padding:
@@ -842,7 +916,7 @@ a {
 
 
     .section-heading {
-        margin-bottom: 28px;
+        margin-bottom: 25px;
     }
 
 
@@ -851,7 +925,7 @@ a {
     }
 
 
-    /* Cards */
+    /* Project cards */
 
     .projects-grid {
         grid-template-columns: 1fr;
