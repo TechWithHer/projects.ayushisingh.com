@@ -14,6 +14,11 @@
         content="DevOps, Cloud, Automation and Infrastructure projects by Ayushi Singh."
     >
 
+    <meta
+        name="author"
+        content="Ayushi Singh"
+    >
+
     <title>Ayushi Singh | DevOps Projects</title>
 
     <link rel="stylesheet" href="style.css">
@@ -22,9 +27,9 @@
 
 <body>
 
-    <!-- =========================
+    <!-- =========================================
          HEADER
-    ========================== -->
+    ========================================== -->
 
     <header class="site-header">
 
@@ -66,20 +71,58 @@
 
 
 
-    <!-- =========================
-         MAIN CONTENT
-    ========================== -->
+    <!-- =========================================
+         MAIN
+    ========================================== -->
 
     <main>
 
 
-        <!-- =========================
+        <!-- =====================================
              HERO
-        ========================== -->
+        ====================================== -->
 
         <section class="hero">
 
-            <div class="container">
+            <!--
+                Subtle DevOps-inspired background.
+                Pure CSS - no images or JavaScript.
+            -->
+
+            <div
+                class="hero-background"
+                aria-hidden="true"
+            >
+
+                <div class="grid-plane"></div>
+
+
+                <!-- Nodes -->
+
+                <div class="devops-node node-1"></div>
+                <div class="devops-node node-2"></div>
+                <div class="devops-node node-3"></div>
+                <div class="devops-node node-4"></div>
+                <div class="devops-node node-5"></div>
+
+
+                <!-- Connections -->
+
+                <div class="connection connection-1"></div>
+                <div class="connection connection-2"></div>
+                <div class="connection connection-3"></div>
+                <div class="connection connection-4"></div>
+
+
+                <!-- 3D cubes -->
+
+                <div class="cube cube-1"></div>
+                <div class="cube cube-2"></div>
+
+            </div>
+
+
+            <div class="container hero-content">
 
                 <p class="eyebrow">
                     DEVOPS · CLOUD · AUTOMATION
@@ -101,15 +144,19 @@
 
 
 
-        <!-- ==================================================
-             MAIN / REAL PROJECTS
-        =================================================== -->
+        <!-- =====================================
+             MAIN PROJECTS
+        ====================================== -->
 
         <section class="projects-section">
 
             <div class="container">
 
                 <div class="section-heading">
+
+                    <span class="section-label">
+                        01
+                    </span>
 
                     <h2>
                         Main Projects
@@ -128,12 +175,16 @@
 
 
                     <!-- =========================
-                         PROJECT 1
+                         SG API MONITOR
                     ========================== -->
 
                     <article class="project-card">
 
                         <div class="project-content">
+
+                            <div class="project-number">
+                                PROJECT 01
+                            </div>
 
                             <h3>
                                 SG API Monitor
@@ -153,10 +204,9 @@
                             <p>
                                 A monitoring and observability project focused
                                 on API availability and application health.
-                                The project uses metrics collection and
-                                visualization to demonstrate practical
-                                monitoring concepts relevant to DevOps and
-                                SRE environments.
+                                The project demonstrates metrics collection,
+                                monitoring and visualization concepts relevant
+                                to DevOps and SRE environments.
                             </p>
 
                         </div>
@@ -168,7 +218,8 @@
                             target="_blank"
                             rel="noopener noreferrer"
                         >
-                            View on GitHub →
+                            View on GitHub
+                            <span>→</span>
                         </a>
 
                     </article>
@@ -176,12 +227,16 @@
 
 
                     <!-- =========================
-                         PROJECT 2
+                         AWS INFRASTRUCTURE
                     ========================== -->
 
                     <article class="project-card">
 
                         <div class="project-content">
+
+                            <div class="project-number">
+                                PROJECT 02
+                            </div>
 
                             <h3>
                                 AWS Multi-Environment Infrastructure
@@ -200,10 +255,9 @@
                             <p>
                                 An Infrastructure as Code project focused on
                                 managing AWS infrastructure across multiple
-                                environments. The project demonstrates
-                                repeatable infrastructure provisioning,
-                                configuration management and DevOps workflows
-                                using Terraform.
+                                environments. It demonstrates repeatable
+                                infrastructure provisioning, configuration
+                                management and DevOps workflows using Terraform.
                             </p>
 
                         </div>
@@ -215,7 +269,8 @@
                             target="_blank"
                             rel="noopener noreferrer"
                         >
-                            View on GitHub →
+                            View on GitHub
+                            <span>→</span>
                         </a>
 
                     </article>
@@ -223,12 +278,16 @@
 
 
                     <!-- =========================
-                         PROJECT 3
+                         IAQAP
                     ========================== -->
 
                     <article class="project-card">
 
                         <div class="project-content">
+
+                            <div class="project-number">
+                                PROJECT 03
+                            </div>
 
                             <h3>
                                 Serverless Air Quality Analytics Platform
@@ -261,7 +320,8 @@
                             target="_blank"
                             rel="noopener noreferrer"
                         >
-                            View on GitHub →
+                            View on GitHub
+                            <span>→</span>
                         </a>
 
                     </article>
@@ -275,15 +335,19 @@
 
 
 
-        <!-- ==================================================
+        <!-- =====================================
              IN PROCESS PROJECTS
-        =================================================== -->
+        ====================================== -->
 
         <section class="projects-section">
 
             <div class="container">
 
                 <div class="section-heading">
+
+                    <span class="section-label">
+                        02
+                    </span>
 
                     <h2>
                         In Process Projects
@@ -301,12 +365,16 @@
 
 
                     <!-- =========================
-                         PROJECT
+                         PORTFOLIO
                     ========================== -->
 
                     <article class="project-card">
 
                         <div class="project-content">
+
+                            <div class="project-number">
+                                IN PROCESS
+                            </div>
 
                             <h3>
                                 DevOps Projects Portfolio
@@ -327,7 +395,7 @@
                                 A dedicated portfolio for documenting and
                                 showcasing DevOps, cloud, automation,
                                 infrastructure and learning projects.
-                                This project is also being used to practise
+                                The project is also being used to practise
                                 CI/CD and production deployment workflows.
                             </p>
 
@@ -340,7 +408,8 @@
                             target="_blank"
                             rel="noopener noreferrer"
                         >
-                            View on GitHub →
+                            View on GitHub
+                            <span>→</span>
                         </a>
 
                     </article>
@@ -354,9 +423,9 @@
 
 
 
-        <!-- ==================================================
+        <!-- =====================================
              LEARNING & PRACTICE PROJECTS
-        =================================================== -->
+        ====================================== -->
 
         <section class="projects-section">
 
@@ -364,14 +433,17 @@
 
                 <div class="section-heading">
 
+                    <span class="section-label">
+                        03
+                    </span>
+
                     <h2>
                         Learning &amp; Practice Projects
                     </h2>
 
                     <p>
-                        Projects I built while strengthening my
-                        DevOps, Linux, automation, scripting and
-                        CI/CD fundamentals.
+                        Projects I built while strengthening my DevOps,
+                        Linux, automation, scripting and CI/CD fundamentals.
                     </p>
 
                 </div>
@@ -381,12 +453,16 @@
 
 
                     <!-- =========================
-                         PROJECT 1
+                         LOG ANALYTICS TOOLKIT
                     ========================== -->
 
                     <article class="project-card">
 
                         <div class="project-content">
+
+                            <div class="project-number">
+                                PROJECT 04
+                            </div>
 
                             <h3>
                                 Log Analytics Toolkit
@@ -407,10 +483,9 @@
                                 A lightweight CLI-based log analytics and
                                 statistical anomaly detection toolkit designed
                                 for DevOps and SRE environments. The project
-                                analyses application logs, generates
-                                statistics, detects unusual patterns,
-                                maintains execution history and includes
-                                automated testing and CI validation.
+                                analyses application logs, generates statistics,
+                                detects unusual patterns and includes automated
+                                testing and CI validation.
                             </p>
 
                         </div>
@@ -422,7 +497,8 @@
                             target="_blank"
                             rel="noopener noreferrer"
                         >
-                            View on GitHub →
+                            View on GitHub
+                            <span>→</span>
                         </a>
 
                     </article>
@@ -430,12 +506,16 @@
 
 
                     <!-- =========================
-                         PROJECT 2
+                         SYSTEM UTILITIES
                     ========================== -->
 
                     <article class="project-card">
 
                         <div class="project-content">
+
+                            <div class="project-number">
+                                PROJECT 05
+                            </div>
 
                             <h3>
                                 System Utilities CLI Toolkit
@@ -455,9 +535,8 @@
                             <p>
                                 A CLI-based system utilities project created
                                 to practise Linux administration, shell
-                                scripting, process management, file
-                                operations, monitoring concepts and
-                                automation.
+                                scripting, process management, file operations,
+                                monitoring concepts and automation.
                             </p>
 
                         </div>
@@ -469,7 +548,8 @@
                             target="_blank"
                             rel="noopener noreferrer"
                         >
-                            View on GitHub →
+                            View on GitHub
+                            <span>→</span>
                         </a>
 
                     </article>
@@ -477,12 +557,16 @@
 
 
                     <!-- =========================
-                         PROJECT 3
+                         POMODORO TIMER
                     ========================== -->
 
                     <article class="project-card">
 
                         <div class="project-content">
+
+                            <div class="project-number">
+                                PROJECT 06
+                            </div>
 
                             <h3>
                                 Pomodoro Timer
@@ -513,7 +597,8 @@
                             target="_blank"
                             rel="noopener noreferrer"
                         >
-                            View on GitHub →
+                            View on GitHub
+                            <span>→</span>
                         </a>
 
                     </article>
@@ -530,9 +615,9 @@
 
 
 
-    <!-- =========================
+    <!-- =========================================
          FOOTER
-    ========================== -->
+    ========================================== -->
 
     <footer class="site-footer">
 
