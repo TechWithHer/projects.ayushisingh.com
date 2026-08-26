@@ -1,7 +1,7 @@
 {
-  "name": "devops-projects-portfolio",
+  "name": "projects.ayushisingh.com",
   "version": "1.0.0",
-  "private": true,
+  "private": false,
   "description": "Ayushi Singh's DevOps and Cloud Projects Portfolio",
   "scripts": {
     "start": "node server.js"
